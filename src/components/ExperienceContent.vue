@@ -61,7 +61,7 @@ const expList = ref([
     company: '廣島 格蘭王子飯店',
     location: '日本 廣島',
     role: '研修生',
-    period: '2018',
+    period: '2018/07 - 2018/08',
     x: 42,
     y: 43,
     tasks: [
@@ -76,7 +76,7 @@ const expList = ref([
     company: '池袋 太陽城王子飯店',
     location: '日本 東京',
     role: '接待人員',
-    period: '2019 - 2020',
+    period: '2019/10 - 2020/04',
     x: 62,
     y: 37,
     tasks: [
@@ -92,7 +92,7 @@ const expList = ref([
     company: '加賀屋溫泉酒店',
     location: '台灣 台北',
     role: '櫃檯接待員',
-    period: '2020 - 2021',
+    period: '2020/08 - 2021/09',
     x: 35,
     y: 69,
     tasks: [
@@ -107,7 +107,7 @@ const expList = ref([
     company: '嘉里大榮物流',
     location: '台灣 台北',
     role: '程式設計師',
-    period: '2022 - 2025',
+    period: '2022/03 - 2025/04',
     x: 35,
     y: 72,
     tasks: [
@@ -124,7 +124,7 @@ const expList = ref([
     company: '55688集團-台灣智慧生活網',
     location: '台灣 新北',
     role: '數據工程師',
-    period: '2025 - 至今',
+    period: '2025/08 - 2026/12',
     x: 34,
     y: 76,
     tasks: [
